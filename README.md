@@ -1,5 +1,3 @@
-# transport-poverty-england
-Data sources for the England transport-poverty paper
 # Data sources: The two faces of transport poverty
 
 This repository documents the publicly available data sources used in:
@@ -32,7 +30,7 @@ All datasets are publicly available under the Open Government Licence v3.0.
 
 All datasets were accessed on **30 November 2026**.
 
-## Data and code availability
+## Data availability
 
 No new primary data were collected. The data are available from the official sources listed above.
 
