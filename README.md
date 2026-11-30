@@ -1,5 +1,5 @@
 # transport-poverty-england
-Data sources and analysis code for the England transport-poverty paper
+Data sources for the England transport-poverty paper
 # Data sources: The two faces of transport poverty
 
 This repository documents the publicly available data sources used in:
